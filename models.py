@@ -1,5 +1,5 @@
 """Small data-access layer for the Tailor Shop application."""
-from .database import fetch_all, fetch_one, execute
+from database import fetch_all, fetch_one, execute
 
 class Customer:
     @staticmethod
