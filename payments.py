@@ -1,6 +1,6 @@
 from flask import Blueprint, jsonify, request
-from .database import fetch_one
-from .models import Payment
+from database import fetch_one
+from models import Payment
 
 payments_bp = Blueprint("payments", __name__, url_prefix="/api/payments")
 
