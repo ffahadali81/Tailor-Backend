@@ -1,8 +1,8 @@
 from flask import Flask, jsonify, render_template
-from .config import Config
-from .customers import customers_bp
-from .orders import orders_bp
-from .payments import payments_bp
+from config import Config
+from customers import customers_bp
+from orders import orders_bp
+from payments import payments_bp
 
 def create_app():
     app = Flask(
