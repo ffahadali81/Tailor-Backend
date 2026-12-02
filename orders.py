@@ -1,5 +1,5 @@
 from flask import Blueprint, jsonify, request
-from .models import Order, Customer
+from models import Order, Customer
 
 orders_bp = Blueprint("orders", __name__, url_prefix="/api/orders")
 VALID_STATUSES = {"Pending", "In Progress", "Completed", "Delivered", "Cancelled"}
