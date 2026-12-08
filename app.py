@@ -19,7 +19,7 @@ def create_app():
 
     @app.get("/")
     def dashboard():
-        return render_template("dashboard.html")
+        return "<h1>Tailor Backend </h1>"
 
     @app.get("/customers")
     def customers_page():
